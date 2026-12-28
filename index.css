@@ -12,3 +12,88 @@ body {
     width: 375px;
     margin: 0 auto;
 }
+
+
+.logo {
+    width: 127px;
+    height: auto;
+}
+
+.user-avatar,
+.avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Post Card */
+.post {
+    background-color: #FFFFFF;
+    margin-bottom: 25px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 10px;
+}
+
+.name {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 16px;
+}
+
+.location {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 15px;
+}
+
+/* Main Post Image */
+.post-img {
+    width: 100%;
+    height: 375px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Post Footer & Icons */
+.post-footer {
+    padding: 21px 10px 16px 10px;
+}
+
+.action-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.icon {
+    width: 23px;
+    height: 23px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.icon:hover {
+    opacity: 0.5;
+}
+
+.likes,
+.username {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.likes {
+    margin-bottom: 12px;
+}
+
+.comment {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16px;
+}
