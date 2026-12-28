@@ -28,3 +28,7 @@ const posts = [
     }
 ]
 
+const feedcontainer = document.getElementById("feed-container")
+function renderpost(){
+    let postHTML = ""
+}
