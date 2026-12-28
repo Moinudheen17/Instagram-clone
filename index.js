@@ -31,4 +31,30 @@ const posts = [
 const feedcontainer = document.getElementById("feed-container")
 function renderpost(){
     let postHTML = ""
+
+     for (let i = 0; i < posts.length; i++) {
+        postsHTML += `
+            <article class="post">
+                <div class="post-header">
+                    <img class="avatar" src="${posts[i].avatar}" alt="${posts[i].name} avatar">
+                    <div>
+                        <p class="name">${posts[i].name}</p>
+                        <p class="location">${posts[i].location}</p>
+                    </div>
+                </div>
+                
+                <img class="post-img" src="${posts[i].post}" alt="Post by ${posts[i].name}">
+                
+                <div class="post-footer">
+                    <p class="likes"><strong>${posts[i].likes} likes</strong></p>
+                    <p class="comment"><strong>${posts[i].username}</strong> ${posts[i].comment}</p>
+                </div>
+            </article>
+        `
+    }
+    
+    feedContainer.innerHTML = postsHTML
 }
+
+renderPosts()
+
