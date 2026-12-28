@@ -28,7 +28,7 @@ const posts = [
     }
 ]
 
-const feedcontainer = document.getElementById("feed-container")
+const feedContainer = document.getElementById("feed-container")
 function renderpost(){
     let postHTML = ""
 
