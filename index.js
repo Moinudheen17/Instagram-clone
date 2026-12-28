@@ -29,7 +29,7 @@ const posts = [
 ]
 
 const feedContainer = document.getElementById("feed-container")
-function renderpost(){
+function renderPosts(){
     let postsHTML = ""
 
      for (let i = 0; i < posts.length; i++) {
