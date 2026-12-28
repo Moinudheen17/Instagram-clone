@@ -89,7 +89,9 @@ body {
 .icon:hover {
     opacity: 0.5;
 }
-.icom
+.icon:active{
+    background-color: red;
+}
 
 .likes,
 .username {
@@ -105,4 +107,9 @@ body {
     font-size: 13px;
     font-weight: 400;
     line-height: 16px;
+}
+.liked-heart {
+    filter: invert(27%) sepia(91%) saturate(7414%) hue-rotate(355deg) brightness(96%) contrast(116%);
+    transform: scale(1.15);
+    transition: transform 0.15s ease;
 }
